@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Unilink | Velocity — Professional Connectivity</title>
+    <title>Unilink | Teal & Blue — Seamless Horizon</title>
     <!-- Professional font system: Inter + Manrope -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
@@ -15,22 +15,25 @@
         }
 
         :root {
-            --red: #E11D48;
-            --red-soft: #fb7185;
-            --red-dark: #9f1239;
-            --red-glow: rgba(225, 29, 72, 0.2);
+            --teal: #0F766E;
+            --teal-dark: #0D5D56;
+            --teal-soft: #14B8A6;
+            --teal-pale: #E6FFFA;
+            --teal-glow: rgba(15, 118, 110, 0.2);
             --blue: #1E3A8A;
-            --blue-vibrant: #2563eb;
-            --blue-dark: #0f2b6d;
-            --blue-glow: rgba(30, 58, 138, 0.15);
-            --accent-gradient: linear-gradient(125deg, var(--red) 0%, var(--blue) 100%);
-            --black: #0a0a0c;
-            --gray-900: #18181b;
-            --gray-700: #3f3f46;
-            --gray-500: #6b7280;
-            --gray-300: #e4e4e7;
-            --gray-100: #f8fafc;
-            --white: #ffffff;
+            --blue-vibrant: #2563EB;
+            --blue-dark: #172554;
+            --blue-pale: #EFF6FF;
+            --blue-glow: rgba(30, 58, 138, 0.12);
+            --accent-gradient: linear-gradient(125deg, var(--teal) 0%, var(--blue) 100%);
+            --accent-soft: linear-gradient(135deg, #E6FFFA, #EFF6FF);
+            --black: #0A0A0C;
+            --gray-900: #18181B;
+            --gray-700: #3F3F46;
+            --gray-500: #6B7280;
+            --gray-300: #E2E8F0;
+            --gray-100: #F8FAFC;
+            --white: #FFFFFF;
             --radius-card: 1.75rem;
             --radius-pill: 9999px;
         }
@@ -49,7 +52,7 @@
             -webkit-font-smoothing: antialiased;
         }
 
-        /* professional grain texture (subtle) */
+        /* subtle grain texture */
         .grain {
             position: fixed;
             top: 0;
@@ -66,7 +69,7 @@
         .navbar {
             background: rgba(255, 255, 255, 0.96);
             backdrop-filter: blur(10px);
-            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            border-bottom: 1px solid rgba(15, 118, 110, 0.15);
             position: sticky;
             top: 0;
             z-index: 100;
@@ -113,13 +116,13 @@
         }
 
         .nav-cta {
-            background: var(--red);
+            background: var(--teal);
             color: white !important;
             padding: 8px 24px;
             border-radius: var(--radius-pill);
             font-weight: 600 !important;
             transition: all 0.25s;
-            box-shadow: 0 2px 8px rgba(225, 29, 72, 0.2);
+            box-shadow: 0 2px 8px rgba(15, 118, 110, 0.25);
         }
 
         .nav-cta:hover {
@@ -143,7 +146,7 @@
         /* ===== HERO ===== */
         .hero {
             position: relative;
-            background: radial-gradient(ellipse at 80% 30%, rgba(225, 29, 72, 0.02), rgba(30, 58, 138, 0.01));
+            background: radial-gradient(ellipse at 80% 30%, rgba(15, 118, 110, 0.02), rgba(30, 58, 138, 0.01));
             padding: 96px 0 88px;
             overflow: hidden;
         }
@@ -162,14 +165,14 @@
             display: inline-flex;
             align-items: center;
             gap: 10px;
-            background: linear-gradient(95deg, #fff0f3, #eef2ff);
-            color: var(--red-dark);
+            background: linear-gradient(95deg, var(--teal-pale), var(--blue-pale));
+            color: var(--teal-dark);
             font-weight: 600;
             font-size: 0.7rem;
             padding: 5px 16px;
             border-radius: 40px;
             margin-bottom: 24px;
-            border-left: 3px solid var(--red);
+            border-left: 3px solid var(--teal);
             font-family: 'Inter', sans-serif;
             letter-spacing: 0.3px;
         }
@@ -184,7 +187,7 @@
         }
 
         @keyframes pulseBeat {
-            0%, 100% { transform: scale(0.8); opacity: 0.6; background: var(--red);}
+            0%, 100% { transform: scale(0.8); opacity: 0.6; background: var(--teal);}
             50% { transform: scale(1.3); opacity: 1; background: var(--blue);}
         }
 
@@ -193,7 +196,7 @@
             font-size: 3.6rem;
             font-weight: 800;
             line-height: 1.2;
-            background: linear-gradient(135deg, #0a0a0c 20%, var(--red) 55%, var(--blue) 85%);
+            background: linear-gradient(135deg, #0A0A0C 20%, var(--teal) 55%, var(--blue) 85%);
             background-clip: text;
             -webkit-background-clip: text;
             color: transparent;
@@ -229,7 +232,7 @@
             align-items: center;
             gap: 10px;
             transition: all 0.3s;
-            box-shadow: 0 8px 16px -6px var(--red-glow);
+            box-shadow: 0 8px 16px -6px var(--teal-glow);
             font-size: 0.9rem;
         }
 
@@ -252,23 +255,23 @@
         }
 
         .btn-outline:hover {
-            border-color: var(--red);
-            color: var(--red);
+            border-color: var(--teal);
+            color: var(--teal);
         }
 
         .hero-card-main {
-            background: linear-gradient(145deg, #0f172a, #111827);
+            background: linear-gradient(145deg, #0F172A, #111827);
             border-radius: 1.75rem;
             padding: 36px 32px;
             box-shadow: 0 30px 40px -12px rgba(0, 0, 0, 0.25);
-            border: 1px solid rgba(225, 29, 72, 0.35);
+            border: 1px solid rgba(15, 118, 110, 0.4);
         }
 
         .hero-card-main .speed {
             font-family: 'Manrope', sans-serif;
             font-size: 3.4rem;
             font-weight: 800;
-            background: linear-gradient(125deg, #ffffff, #fda4af);
+            background: linear-gradient(125deg, #FFFFFF, #A7F3D0);
             background-clip: text;
             -webkit-background-clip: text;
             color: transparent;
@@ -290,7 +293,7 @@
         }
 
         .speed-bar.active {
-            background: linear-gradient(to top, var(--red), var(--blue));
+            background: linear-gradient(to top, var(--teal), var(--blue));
         }
 
         .hero-stats {
@@ -304,13 +307,13 @@
             background: white;
             border-radius: 1.25rem;
             padding: 16px 14px;
-            border-left: 3px solid var(--red);
+            border-left: 3px solid var(--teal);
             transition: 0.2s;
         }
 
         .hero-stat:hover {
             border-left-color: var(--blue);
-            background: #fef9fa;
+            background: #F0FDFA;
         }
 
         .hero-stat .num {
@@ -423,11 +426,11 @@
             padding: 40px 32px;
             text-align: center;
             box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.04);
-            border: 1px solid rgba(225, 29, 72, 0.12);
+            border: 1px solid rgba(15, 118, 110, 0.15);
         }
 
         .uptime-ring svg circle:last-child {
-            stroke: url(#redBlueGrad);
+            stroke: url(#tealBlueGrad);
         }
 
         /* packages */
@@ -442,19 +445,19 @@
             background: white;
             border-radius: 1.75rem;
             padding: 32px 28px;
-            border: 1px solid #edf2f7;
+            border: 1px solid #EDF2F7;
             transition: all 0.3s;
         }
 
         .package-card:hover {
-            border-color: var(--red);
+            border-color: var(--teal);
             transform: translateY(-6px);
-            box-shadow: 0 24px 36px -16px rgba(225, 29, 72, 0.2);
+            box-shadow: 0 24px 36px -16px rgba(15, 118, 110, 0.2);
         }
 
         .package-card.featured {
-            background: linear-gradient(145deg, #0b1120, #111827);
-            border-color: #1e293b;
+            background: linear-gradient(145deg, #0B1120, #111827);
+            border-color: #1E293B;
             color: white;
         }
 
@@ -485,12 +488,12 @@
         }
 
         .card-badge.popular {
-            background: var(--red);
+            background: var(--teal);
             color: white;
         }
 
         .card-badge.value {
-            background: #e0e7ff;
+            background: var(--blue-pale);
             color: var(--blue-dark);
         }
 
@@ -522,11 +525,11 @@
         }
 
         .package-card.featured .feature-list li {
-            color: #cbd5e1;
+            color: #CBD5E1;
         }
 
         .feature-list li i {
-            color: var(--red);
+            color: var(--teal);
             width: 18px;
             font-size: 0.8rem;
         }
@@ -550,7 +553,7 @@
         }
 
         .btn-card-outline {
-            border: 1.5px solid #e2e8f0;
+            border: 1.5px solid #E2E8F0;
             color: var(--black);
         }
 
@@ -561,7 +564,7 @@
 
         /* OTT */
         .services {
-            background: linear-gradient(145deg, #fef9fa, #f1f5fe);
+            background: linear-gradient(145deg, #F0FDFA, #EFF6FF);
         }
 
         .ott-grid {
@@ -577,7 +580,7 @@
             padding: 22px 12px;
             text-align: center;
             transition: all 0.2s;
-            border: 1px solid #eef2ff;
+            border: 1px solid #EEF2FF;
         }
 
         .ott-card i {
@@ -600,6 +603,11 @@
             color: var(--gray-500);
         }
 
+        .ott-card:hover {
+            border-color: var(--teal);
+            transform: translateY(-5px);
+        }
+
         .ott-footer {
             background: white;
             border-radius: 1.5rem;
@@ -607,7 +615,7 @@
             display: flex;
             align-items: center;
             gap: 18px;
-            border-left: 5px solid var(--red);
+            border-left: 5px solid var(--teal);
         }
 
         .ott-footer p {
@@ -625,12 +633,12 @@
         .contact-item-icon {
             width: 46px;
             height: 46px;
-            background: linear-gradient(135deg, #ffe4e8, #e0eaff);
+            background: linear-gradient(135deg, var(--teal-pale), var(--blue-pale));
             border-radius: 18px;
             display: flex;
             align-items: center;
             justify-content: center;
-            color: var(--red);
+            color: var(--teal);
         }
 
         .contact-item strong {
@@ -648,7 +656,7 @@
             background: var(--gray-100);
             border-radius: 1.75rem;
             padding: 40px 36px;
-            border-top: 4px solid var(--red);
+            border-top: 4px solid var(--teal);
         }
 
         .contact-form-card h3 {
@@ -663,7 +671,7 @@
             width: 100%;
             padding: 12px 16px;
             border-radius: 16px;
-            border: 1.5px solid #eef2ff;
+            border: 1.5px solid #EEF2FF;
             background: white;
             font-family: 'Inter', sans-serif;
             font-size: 0.9rem;
@@ -672,7 +680,7 @@
 
         .form-group input:focus,
         .form-group textarea:focus {
-            border-color: var(--blue);
+            border-color: var(--teal);
             outline: none;
         }
 
@@ -689,11 +697,16 @@
             transition: 0.2s;
         }
 
+        .btn-submit:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 8px 20px rgba(15, 118, 110, 0.3);
+        }
+
         footer {
-            background: #0b1120;
+            background: #0B1120;
             padding: 44px 0;
             text-align: center;
-            border-top: 2px solid var(--red);
+            border-top: 2px solid var(--teal);
         }
 
         .footer-logo {
@@ -704,14 +717,17 @@
 
         footer p {
             font-family: 'Inter', sans-serif;
-            color: #94a3b8;
+            color: #94A3B8;
             margin-top: 18px;
             font-size: 0.8rem;
         }
 
         footer a {
-            color: #f97316;
+            color: #14B8A6;
             text-decoration: none;
+        }
+        footer a:hover {
+            color: #60A5FA;
         }
 
         /* responsive */
@@ -735,7 +751,7 @@
                 background: white;
                 padding: 28px;
                 box-shadow: 0 20px 30px rgba(0, 0, 0, 0.06);
-                border-bottom: 2px solid var(--red);
+                border-bottom: 2px solid var(--teal);
             }
             .nav-links.active {
                 display: flex;
@@ -791,7 +807,7 @@
                 <div class="hero-visual">
                     <div class="hero-card-main">
                         <div class="speed">1 Gbps <span style="font-size:1rem;">max speed</span></div>
-                        <div class="label" style="color:#a0aec0; margin: 6px 0 20px; font-size:0.8rem;">Fiber optic low latency</div>
+                        <div class="label" style="color:#A0AEC0; margin: 6px 0 20px; font-size:0.8rem;">Fiber optic low latency</div>
                         <div class="speed-bars">
                             <div class="speed-bar" style="height:14px"></div><div class="speed-bar active" style="height:22px"></div>
                             <div class="speed-bar active" style="height:30px"></div><div class="speed-bar active" style="height:38px"></div>
@@ -825,11 +841,11 @@
                     </div>
                     <div class="about-visual">
                         <div class="about-card">
-                            <svg width="0" height="0"><defs><linearGradient id="redBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#E11D48"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient></defs></svg>
+                            <svg width="0" height="0"><defs><linearGradient id="tealBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient></defs></svg>
                             <div class="uptime-ring">
                                 <svg viewBox="0 0 160 160" width="140" height="140">
-                                    <circle cx="80" cy="80" r="70" fill="none" stroke="#eef2ff" stroke-width="10"/>
-                                    <circle cx="80" cy="80" r="70" fill="none" stroke="url(#redBlueGrad)" stroke-width="10" stroke-dasharray="440" stroke-dashoffset="4.4" stroke-linecap="round"/>
+                                    <circle cx="80" cy="80" r="70" fill="none" stroke="#EEF2FF" stroke-width="10"/>
+                                    <circle cx="80" cy="80" r="70" fill="none" stroke="url(#tealBlueGrad)" stroke-width="10" stroke-dasharray="440" stroke-dashoffset="4.4" stroke-linecap="round"/>
                                 </svg>
                                 <div class="uptime-center" style="position: relative; top: -48px;"><div class="pct" style="font-size:1.8rem; font-weight:800;">99.9%</div><div style="font-size:0.7rem;">uptime</div></div>
                             </div>
@@ -850,9 +866,9 @@
                     <p class="section-sub" style="margin: 0 auto;">Choose the plan that powers your digital life. No contracts, no traps.</p>
                 </div>
                 <div class="card-grid">
-                    <div class="package-card"><div class="card-badge value">Value Pick</div><h3>Limited Plan</h3><div class="price"><sup>₹</sup>599<sub style="font-size:0.9rem;">/month</sub></div><div class="price-note" style="font-size:0.75rem;">100 Mbps • 1500 GB data</div><div class="divider" style="height:1px; background:#edf2f7; margin:18px 0;"></div><ul class="feature-list"><li><i class="fas fa-check-circle"></i> 100 Mbps speed</li><li><i class="fas fa-check-circle"></i> 1500 GB monthly data</li><li><i class="fas fa-check-circle"></i> 5+ OTT apps</li><li><i class="fas fa-check-circle"></i> Basic security</li><li><i class="fas fa-check-circle"></i> Voice support</li></ul><a href="#contact" class="btn-card btn-card-outline">Choose Limited</a></div>
-                    <div class="package-card featured"><div class="card-badge popular">🔥 MOST POPULAR</div><h3>Unlimited Plan</h3><div class="price"><sup>₹</sup>999<sub style="font-size:0.9rem;">/month</sub></div><div class="price-note" style="font-size:0.75rem; opacity:0.8;">300 Mbps • Truly unlimited</div><div class="divider" style="height:1px; background:#2d3a5e; margin:18px 0;"></div><ul class="feature-list"><li><i class="fas fa-check-circle"></i> 300 Mbps unlimited data</li><li><i class="fas fa-check-circle"></i> No FUP, no throttling</li><li><i class="fas fa-check-circle"></i> 15+ OTT add-ons</li><li><i class="fas fa-check-circle"></i> Priority support 24/7</li><li><i class="fas fa-check-circle"></i> Free Wi-Fi 6 router</li></ul><a href="#contact" class="btn-card btn-card-primary">Get Unlimited</a></div>
-                    <div class="package-card"><div class="card-badge value">Enterprise</div><h3>Corporate Plan</h3><div class="price"><sup>₹</sup>1999<sub style="font-size:0.9rem;">/month</sub></div><div class="price-note" style="font-size:0.75rem;">1 Gbps dedicated • SLA 99.99%</div><div class="divider" style="height:1px; background:#edf2f7; margin:18px 0;"></div><ul class="feature-list"><li><i class="fas fa-check-circle"></i> 1 Gbps dedicated line</li><li><i class="fas fa-check-circle"></i> Static IP + SLA guarantee</li><li><i class="fas fa-check-circle"></i> Dedicated account manager</li><li><i class="fas fa-check-circle"></i> Advanced OTT bundles</li><li><i class="fas fa-check-circle"></i> 50GB cloud backup</li></ul><a href="#contact" class="btn-card btn-card-outline">Contact Sales</a></div>
+                    <div class="package-card"><div class="card-badge value">Value Pick</div><h3>Limited Plan</h3><div class="price"><sup>₹</sup>599<sub style="font-size:0.9rem;">/month</sub></div><div class="price-note" style="font-size:0.75rem;">100 Mbps • 1500 GB data</div><div class="divider" style="height:1px; background:#EDF2F7; margin:18px 0;"></div><ul class="feature-list"><li><i class="fas fa-check-circle"></i> 100 Mbps speed</li><li><i class="fas fa-check-circle"></i> 1500 GB monthly data</li><li><i class="fas fa-check-circle"></i> 5+ OTT apps</li><li><i class="fas fa-check-circle"></i> Basic security</li><li><i class="fas fa-check-circle"></i> Voice support</li></ul><a href="#contact" class="btn-card btn-card-outline">Choose Limited</a></div>
+                    <div class="package-card featured"><div class="card-badge popular">🔥 MOST POPULAR</div><h3>Unlimited Plan</h3><div class="price"><sup>₹</sup>999<sub style="font-size:0.9rem;">/month</sub></div><div class="price-note" style="font-size:0.75rem; opacity:0.8;">300 Mbps • Truly unlimited</div><div class="divider" style="height:1px; background:#2D3A5E; margin:18px 0;"></div><ul class="feature-list"><li><i class="fas fa-check-circle"></i> 300 Mbps unlimited data</li><li><i class="fas fa-check-circle"></i> No FUP, no throttling</li><li><i class="fas fa-check-circle"></i> 15+ OTT add-ons</li><li><i class="fas fa-check-circle"></i> Priority support 24/7</li><li><i class="fas fa-check-circle"></i> Free Wi-Fi 6 router</li></ul><a href="#contact" class="btn-card btn-card-primary">Get Unlimited</a></div>
+                    <div class="package-card"><div class="card-badge value">Enterprise</div><h3>Corporate Plan</h3><div class="price"><sup>₹</sup>1999<sub style="font-size:0.9rem;">/month</sub></div><div class="price-note" style="font-size:0.75rem;">1 Gbps dedicated • SLA 99.99%</div><div class="divider" style="height:1px; background:#EDF2F7; margin:18px 0;"></div><ul class="feature-list"><li><i class="fas fa-check-circle"></i> 1 Gbps dedicated line</li><li><i class="fas fa-check-circle"></i> Static IP + SLA guarantee</li><li><i class="fas fa-check-circle"></i> Dedicated account manager</li><li><i class="fas fa-check-circle"></i> Advanced OTT bundles</li><li><i class="fas fa-check-circle"></i> 50GB cloud backup</li></ul><a href="#contact" class="btn-card btn-card-outline">Contact Sales</a></div>
                 </div>
             </div>
         </section>
